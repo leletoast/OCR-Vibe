@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets
+secrets/
+*.json.key
+gcp-sa*.json
+
+# Pipeline runtime data
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+processed/*
+!processed/.gitkeep
+failed/*
+!failed/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
