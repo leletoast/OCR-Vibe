@@ -1,0 +1,2 @@
+# OCR-Vibe
+Vibecoded OCR
